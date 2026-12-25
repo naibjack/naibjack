@@ -14,6 +14,9 @@ WIP right now! ignore any random progress below..
 <img src="https://64.media.tumblr.com/f8cba0742b63881b5ecf248996d6d98e/691c5c38b73fd55b-b1/s640x960/934bd01804af0001d070c7dd06d89dc75d956042.pnj">
 
 <p align="center">
+<img src="https://64.media.tumblr.com/f857cd1cbecf6a229a0358285233e72c/5a445e080413cfbb-e5/s100x200/cbbfe23e2ddfa3a8353240d9a95fae1abaa11488.gifv"> <img src="https://64.media.tumblr.com/45f90eacacce97b66bbc75eca8675494/5a445e080413cfbb-e4/s100x200/21ef29653131a112676ad068542ceff33cc65246.gifv"> <img src="https://64.media.tumblr.com/1eee3887588e375354aa9cc4ac294970/5a445e080413cfbb-51/s100x200/949ecfea8a0427220954d933d85e66adffc4b28d.gifv">
+
+<p align="center">
 <img src="https://64.media.tumblr.com/ccf1fc12b7c3287026f944180cf31d33/691c5c38b73fd55b-b3/s100x200/eeedaf5d8dcda6f20c6f6afe6e89640b8a1c17a6.pnj">
 
 <p align="center">
