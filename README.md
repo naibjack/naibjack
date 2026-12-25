@@ -13,7 +13,7 @@
 <p align="center">
 <img src="https://64.media.tumblr.com/72cf4fba50373d7b520df3ade7eb9b55/3c2c210dbc46ea24-a1/s75x75_c1/c1d2ad9d317d84d8015d9700db81a0d56c834cec.gifv">⠀⠀♀　ꕀ　<img src="https://64.media.tumblr.com/7869ec8ad78161b9ec6d766aeb6a1bc8/3c2c210dbc46ea24-36/s75x75_c1/e72b91dfa08b2edc8667bf87dcd0f5ce0c254cf6.gifv"> <img src="https://64.media.tumblr.com/a3cea4f3b5c26782dd5a73f25159ca36/3c2c210dbc46ea24-3e/s75x75_c1/a8965e70d8e3f3cb194669f250ccd98702f8ed1f.gifv">　nb　<img src="https://64.media.tumblr.com/53c27214e78f6be41c73fc2a4fe35bc8/543110503f68f349-46/s75x75_c1/bcf951aa8ff6173cd7312da8f61e9363b5dc96bf.gifv">  𓂃　₎₎
 <p align="center">
-𓎠𓎠　˘　they 　  ིܳ   𐂯    ֢ 
+𓎠𓎠　˘　<img src="https://64.media.tumblr.com/e560a35ad1faac872ae85881777cf88f/3c2c210dbc46ea24-5d/s75x75_c1/1297f2ad57573cf7b260e8c4522f219fc2c70677.gifv">　๑　they 　  ིܳ   𐂯    ֢ 
 <p align="center">
 ⏔‿◞ ྀི꒰ ᧔ෆ᧓ ꒱  ྀི◟‿⏔
 
