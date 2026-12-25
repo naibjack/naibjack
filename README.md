@@ -1,6 +1,28 @@
 <p align="center">
 <img src="https://64.media.tumblr.com/f8cba0742b63881b5ecf248996d6d98e/691c5c38b73fd55b-b1/s640x960/934bd01804af0001d070c7dd06d89dc75d956042.pnj">
 
+
+
+
+
+
+<p align="center">
+◟ ᛝ ˙　<ins>mo</ins>cha　꒱　22　<img src="https://64.media.tumblr.com/b2aa682af1f61c9e90c3435c4634501b/c387b93dab3d5644-5d/s75x75_c1/6000d8865d80dcb921fbb59cc3a9d160c3aab3ea.gifv">　 ་།† ‿ 𝜗℘
+<p align="center">
+<img src="https://64.media.tumblr.com/72cf4fba50373d7b520df3ade7eb9b55/3c2c210dbc46ea24-a1/s75x75_c1/c1d2ad9d317d84d8015d9700db81a0d56c834cec.gifv">⠀⠀♀　ꕀ　<img src="https://64.media.tumblr.com/7869ec8ad78161b9ec6d766aeb6a1bc8/3c2c210dbc46ea24-36/s75x75_c1/e72b91dfa08b2edc8667bf87dcd0f5ce0c254cf6.gifv"> <img src="https://64.media.tumblr.com/a3cea4f3b5c26782dd5a73f25159ca36/3c2c210dbc46ea24-3e/s75x75_c1/a8965e70d8e3f3cb194669f250ccd98702f8ed1f.gifv">　nb　<img src="https://64.media.tumblr.com/53c27214e78f6be41c73fc2a4fe35bc8/543110503f68f349-46/s75x75_c1/bcf951aa8ff6173cd7312da8f61e9363b5dc96bf.gifv">  𓂃　₎₎
+<p align="center">
+𓎠𓎠　˘　they 　  ིܳ   𐂯    ֢ 
+<p align="center">
+⏔‿◞ ྀི꒰ ᧔ෆ᧓ ꒱  ྀི◟‿⏔
+
+
+
+
+
+
+
+
+
 <p align="center">
 <img src="https://64.media.tumblr.com/f857cd1cbecf6a229a0358285233e72c/5a445e080413cfbb-e5/s100x200/cbbfe23e2ddfa3a8353240d9a95fae1abaa11488.gifv"> <img src="https://64.media.tumblr.com/45f90eacacce97b66bbc75eca8675494/5a445e080413cfbb-e4/s100x200/21ef29653131a112676ad068542ceff33cc65246.gifv"> <img src="https://64.media.tumblr.com/1eee3887588e375354aa9cc4ac294970/5a445e080413cfbb-51/s100x200/949ecfea8a0427220954d933d85e66adffc4b28d.gifv">
 
