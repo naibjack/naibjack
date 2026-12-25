@@ -4,7 +4,7 @@
 
 
 <p align="center">
--main img here/wip-
+<img src="https://64.media.tumblr.com/88d922b3dee99b062619bca1fd24f930/b669e8cb59a2e28f-cd/s400x600/9e34e494ddeafa50662a395497607fabce29fb9c.pnj">
 
 
 
