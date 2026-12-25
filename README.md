@@ -11,6 +11,9 @@ basic dni criteria & usually offtab, so don't take offense if i'm afk.
 WIP right now! ignore any random progress below..
 
 <p align="center">
+<img src="https://64.media.tumblr.com/f8cba0742b63881b5ecf248996d6d98e/691c5c38b73fd55b-b1/s640x960/934bd01804af0001d070c7dd06d89dc75d956042.pnj">
+
+<p align="center">
 <img src="https://64.media.tumblr.com/ccf1fc12b7c3287026f944180cf31d33/691c5c38b73fd55b-b3/s100x200/eeedaf5d8dcda6f20c6f6afe6e89640b8a1c17a6.pnj">
 
 <p align="center">
@@ -18,3 +21,6 @@ WIP right now! ignore any random progress below..
 
 <p align="center">
 <img src="https://64.media.tumblr.com/bb6bb3a209e38ded5fa94a0fc40d9f70/691c5c38b73fd55b-d5/s100x200/5c79f17af23b3087202941a39feb3598939800a3.pnj"> <img src="https://64.media.tumblr.com/b565c88c81b5608c2c9370766737011a/cf85c063838809c3-50/s100x200/718d7cf3fc5cea5c05521deb0f3898d0a152bd3b.gifv"> <img src="https://64.media.tumblr.com/a83ae255ae17419c13c2f5982e0b8e23/691c5c38b73fd55b-e7/s100x200/83d9342c07070efd9ab57333e27b89350f0c64da.pnj">
+
+<p align="center">
+<img src="https://64.media.tumblr.com/aae30f64e8e4ddcf8ac5f8ff0815b6cd/691c5c38b73fd55b-5f/s640x960/a91b5c898d31e7a6986180c3846815744c5d6ec1.pnj">
